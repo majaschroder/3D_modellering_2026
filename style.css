@@ -17,7 +17,7 @@
     --dark-yellow: #746b08;
     --background-color: #111111;
     --header-color: #161616;
-    --grey: #919191;
+    --grey: #a2a2a2;
     --hover-color: #ffffff0d;
 }
 
@@ -29,10 +29,21 @@ body{
 }
 main{
     min-height: calc(100vh - 10rem);
+
+}
+.projects{
+    display: flex;
+    flex-direction: column;
+    flex-direction: column-reverse;
 }
 
 section{
     padding: 1rem 2rem;
+}
+.flexCenter{
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 header{
@@ -80,6 +91,9 @@ h4{
     font-weight: 500;
     line-height: 0;
 }
+p {
+    font-weight: 300;
+}
 
 .drop-shaddow{
     filter: drop-shadow(0px 5px 10px #0000004c);
@@ -115,8 +129,7 @@ h4{
 
 #card1{
     border: 1px solid var(--blush);
-    background-image: url('img/Bass_strings.jpg');
-
+    background-image: url('img_model/Bass_strings.jpg');
     }
 #card1:hover{
     transition: 0.5s;
@@ -125,7 +138,7 @@ h4{
 
 #card2{
     border: 1px solid var(--light-green);
-    background-image: url('img/Total_01.jpg');
+    background-image: url('img_model/Total_01.jpg');
     }
 #card2:hover{
     transition: 0.5s;       
@@ -134,7 +147,7 @@ h4{
 
 #card3{
     border: 1px solid var(--yellow);
-    background-image: url('img/Wall-E_HD-med.jpg');
+    background-image: url('img_model/Wall-E_HD-med.jpg');
     }
 #card3:hover{
     transition: 0.5s;
@@ -143,8 +156,7 @@ h4{
 
 #card4{
     border: 1px solid var(--light-blue);
-    background-image: url('img_anim/Anim_Oblig_01_09_50_Amin_1_0150.png');
-    
+    background-image: url('img_anim/Anim_Oblig_01_09_50_Amin_1_0150.png');   
     }
 #card4:hover{
     transition: 0.5s;
@@ -161,11 +173,12 @@ h4{
 } 
 
 #card6{
-    border: 1px solid var(--light-green);
+    border: 1px solid var(--blush);
+    background-image: url('img_anim/Katana_Scene2_20_main_1_0379.png');
     }
 #card6:hover{
     transition: 0.5s;
-    filter: drop-shadow(5px 5px 4px var(--dark-green));
+    filter: drop-shadow(5px 5px 4px var(--dark-blush));
 } 
 
 
@@ -174,28 +187,34 @@ h4{
     width: 100%;
     margin-top: 5px;
 }
-.background-color1{
+.bgcolorBlush{
     background-color: var(--blush);
 }
-.color1{
+.colorBlush{
     color: var(--blush);
 }
-.background-color2{
+.bgcolorBlue{
     background-color: var(--light-blue);
 }
-.color2{
+.colorBlue{
     color: var(--light-blue);
 }
-.background-color3{
+.bgcolorYellow{
     background-color: var(--yellow);
 }
-.color3{
+.colorYellow{
     color: var(--yellow);
 }
-.color4{
+.bgcolorGreen{
+    background-color: var(--light-green);
+}
+.colorGreen{
     color: var(--light-green);
 }
-.color5{
+.bgcolorPurple{
+    background-color: var(--purple);
+}
+.colorPurple{
     color: var(--purple);
 }
 
@@ -204,7 +223,7 @@ h4{
         color: #ffffff;
     }
     a:visited{
-        color: #ffffff;
+        color: var(--grey)
     }
     a:hover{
         color: var(--light-green);

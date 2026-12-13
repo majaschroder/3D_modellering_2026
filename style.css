@@ -129,7 +129,7 @@ p {
 
 #card1{
     border: 1px solid var(--blush);
-    background-image: url('img_model/Bass_strings.jpg');
+    background-image: url('img_model/Bass_total.jpg');
     }
 #card1:hover{
     transition: 0.5s;
@@ -138,7 +138,7 @@ p {
 
 #card2{
     border: 1px solid var(--light-green);
-    background-image: url('img_model/Total_01.jpg');
+    background-image: url('img_thumb/Total_01_800_blur.png');
     }
 #card2:hover{
     transition: 0.5s;       

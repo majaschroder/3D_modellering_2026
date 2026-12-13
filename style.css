@@ -166,7 +166,7 @@ p {
 
 #card5{
     border: 1px solid var(--purple);
-    background-image: url('img_thumb/Anim_Oblig2_38_bake_1_0503_800.png');
+    background-image: url('img_anim/Anim_Oblig2_38_bake_1_0503_crop.png');
     }
 #card5:hover{
     transition: 0.5s;       

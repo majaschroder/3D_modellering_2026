@@ -103,6 +103,7 @@ p {
     display: flex;
     flex-wrap: wrap;
     gap: 1rem;
+    text-shadow: 1px 1px 10px rgba(0, 0, 0, 0.5);
 
     article{
         padding: 1rem 2rem;
@@ -129,7 +130,7 @@ p {
 
 #card1{
     border: 1px solid var(--blush);
-    background-image: url('img_model/Bass_total.jpg');
+    background-image: url('img_thumb/Bass_strings_800.png');
     }
 #card1:hover{
     transition: 0.5s;
@@ -138,7 +139,7 @@ p {
 
 #card2{
     border: 1px solid var(--light-green);
-    background-image: url('img_thumb/Total_01_800_blur.png');
+    background-image: url('img_thumb/Total_01_800.png ');
     }
 #card2:hover{
     transition: 0.5s;       
@@ -147,7 +148,7 @@ p {
 
 #card3{
     border: 1px solid var(--yellow);
-    background-image: url('img_model/Wall-E_HD-med.jpg');
+    background-image: url('img_thumb/Wall-E_HD-med_800.png');
     }
 #card3:hover{
     transition: 0.5s;
@@ -156,7 +157,7 @@ p {
 
 #card4{
     border: 1px solid var(--light-blue);
-    background-image: url('img_anim/Anim_Oblig_01_09_50_Amin_1_0150.png');   
+    background-image: url('img_thumb/Anim_Oblig_01_09_50_Amin_1_0150_800.png');   
     }
 #card4:hover{
     transition: 0.5s;
@@ -165,7 +166,7 @@ p {
 
 #card5{
     border: 1px solid var(--purple);
-    background-image: url('img_anim/Anim_Oblig2_38_bake_1_0503_crop.png');
+    background-image: url('img_thumb/Anim_Oblig2_38_bake_1_0503_800.png');
     }
 #card5:hover{
     transition: 0.5s;       
@@ -174,7 +175,7 @@ p {
 
 #card6{
     border: 1px solid var(--blush);
-    background-image: url('img_anim/Katana_Scene2_20_main_1_0379.png');
+    background-image: url('img_thumb/Katana_Scene2_20_main_1_0379_800.png');
     }
 #card6:hover{
     transition: 0.5s;
